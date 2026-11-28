@@ -4,7 +4,7 @@ import type { Dictionary } from "./types";
 export const en = {
   locale: "en",
   meta: {
-    title: "GO! Van | 360 Video Booth, Mirror Photo Booth & Cocktail Van Bar in Laconia, Greece",
+    title: "GO! Van | Photo Booth, 360 & Cocktail Van in Laconia",
     description:
       "360 Video Booth, Mirror Photo Booth, Audio Guestbook and a Cocktail Van Bar for weddings, christenings and events in Laconia, Greece.",
     ogLocale: "en_US",
