@@ -15,3 +15,7 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # The types must match the Node version the site runs on (.node-version, 24); move both together by hand.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
