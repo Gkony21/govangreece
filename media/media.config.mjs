@@ -25,7 +25,8 @@ const tall = [2, 3];
 
 export const media = [
   // Hero: the van at night with guests at its bar, whole, so each screen can crop it its own way. Recognizable people.
-  { id: "hero-van", ref: "P10", src: "IMG_2260.HEIC", kind: "photo", aspect: print, focus: [0.5, 0.5], widths: [480, 828, 1200, 1600], consent: "ok",
+  // P10 with an AI-edited night (sky, light, noise) and the real door logo put back from the original photo.
+  { id: "hero-van", ref: "P10", src: "hero-van-hybrid.jpg", dir: "../design/assets", kind: "photo", aspect: print, focus: [0.5, 0.5], widths: [480, 828, 1200, 1600], consent: "ok",
     alt: { el: "Το GO! Van ανοιχτό τη νύχτα με μωβ φώτα και καλεσμένοι στη μπάρα του", en: "The GO! Van open at night in purple light, with guests at its bar" } },
 
   // Cocktails: the watercolours from the client's 2026 cocktail menu, cut out of the menu's PSD at full resolution.
